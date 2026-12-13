@@ -97,6 +97,12 @@ body, td, p, heading, name, papertitle {
   font-size: 1.2em; 
 }
 
+/* Clicked buttons keep focus; stop the generic a:focus rule from underlining them */
+.btn:focus {
+  color: #303030;
+  text-decoration: none;
+}
+
 .btn:hover {
   background-color: #316CAD;
   color: #fff;
